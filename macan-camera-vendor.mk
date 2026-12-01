@@ -179,6 +179,8 @@ PRODUCT_PACKAGES += \
     libAncHumanRetain-jni_v2 \
     libAncHumanSegFigureFusion-jni \
     libAncHumanVideo-jni \
+    libApsAICompositionJni \
+    libApsAITranslateJni \
     libApsFaceBeautyPreviewProductJni \
     libApsSuperEISPreviewJni \
     libAvatarEngineRender \
@@ -194,6 +196,7 @@ PRODUCT_PACKAGES += \
     libOplusBlurPreviewJNI \
     libOplusStringJNI-extension.oplus \
     libOplusStringJNI \
+    libPalette-Jni \
     libSuperTextWrapper_system_ext \
     libXDocProcessSDK-jni \
     libXDocProcessSDK_system_ext \
@@ -201,7 +204,6 @@ PRODUCT_PACKAGES += \
     libapssuspend-jni.oplus \
     libarcsoft_panorama_burstcapture \
     libarcsoft_wideselfie \
-    libbase-stock \
     libbinauralrenderer_wrapper.qti \
     libbsproxy \
     libcsextimpl \

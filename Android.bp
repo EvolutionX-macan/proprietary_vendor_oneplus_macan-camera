@@ -367,6 +367,61 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libApsAICompositionJni",
+    owner: "oneplus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/libApsAICompositionJni.so",
+            ],
+            shared_libs: [
+                "libvndksupport",
+                "liblog",
+                "libandroid",
+                "libnativewindow",
+                "libdl",
+                "libc",
+                "libm",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    check_elf_files: false,
+    prefer: true,
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libApsAITranslateJni",
+    owner: "oneplus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/libApsAITranslateJni.so",
+            ],
+            shared_libs: [
+                "libvndksupport",
+                "liblog",
+                "libandroid",
+                "libdl",
+                "libc",
+                "libm",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    check_elf_files: false,
+    prefer: true,
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libApsFaceBeautyPreviewProductJni",
     owner: "oneplus",
     strip: {
@@ -808,8 +863,38 @@ cc_prebuilt_library_shared {
                 "libandroid",
                 "libc",
                 "libm",
-                "libstdc++",
                 "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    check_elf_files: false,
+    prefer: true,
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libPalette-Jni",
+    owner: "oneplus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/libPalette-Jni.so",
+            ],
+            shared_libs: [
+                "libvndksupport",
+                "liblog",
+                "libandroid",
+                "libjnigraphics",
+                "libGLESv2",
+                "libEGL",
+                "libnativewindow",
+                "libdl",
+                "libc",
+                "libm",
             ],
         },
     },
@@ -861,12 +946,12 @@ cc_prebuilt_library_shared {
                 "proprietary/system_ext/lib64/libXDocProcessSDK-jni.so",
             ],
             shared_libs: [
+                "libvndksupport",
                 "liblog",
                 "libjnigraphics",
-                "libvndksupport",
+                "libc",
                 "libm",
                 "libdl",
-                "libc",
             ],
         },
     },
@@ -1001,7 +1086,6 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libmpbase_system_ext",
                 "liblog",
-                "libdl",
                 "libc",
                 "libm",
             ],
@@ -1009,31 +1093,6 @@ cc_prebuilt_library_shared {
     },
     compile_multilib: "64",
     check_elf_files: false,
-    prefer: true,
-    system_ext_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libbase-stock",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/system_ext/lib64/libbase-stock.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
 }
@@ -1105,7 +1164,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "camera_platform_flags_c_lib",
-                "libbase-stock",
+                "libbase",
                 "libexif",
                 "libui",
                 "liblog",
@@ -1154,6 +1213,7 @@ cc_prebuilt_library_shared {
                 "vendor.oplus.hardware.sendextcamcmd-V2-ndk",
                 "vendor.oplus.hardware.cameraextension-V1-ndk",
                 "libbsproxy",
+                "libcameracompatbilityinfo",
                 "libc++",
                 "libc",
                 "libm",
@@ -1898,7 +1958,7 @@ cc_prebuilt_library_shared {
                 "android.frameworks.sensorservice@1.0",
                 "libsensorbridge",
                 "libbinder_ndk",
-                "vendor.oplus.hardware.charger-V9-ndk",
+                "vendor.oplus.hardware.charger-V11-ndk",
                 "liboutils",
                 "libocompression",
                 "vendor.oplus.hardware.commondcs-V1-ndk",
@@ -1915,6 +1975,7 @@ cc_prebuilt_library_shared {
                 "camera.oemlayer.logger",
                 "camera.oemlayer.healthmonitor",
                 "libopluscameraframeboost",
+                "libocam_hmbird",
                 "libc++",
                 "libc",
                 "libm",
