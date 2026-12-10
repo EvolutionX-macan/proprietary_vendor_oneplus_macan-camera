@@ -238,7 +238,10 @@ PRODUCT_PACKAGES += \
     libalogencrypt \
     libarcsoft_hdr_couple_api_V2 \
     libstblur_api \
+    AIUnit \
+    FileEncryption \
     OplusAppPlatform \
     OplusCamera \
+    OppoGallery2 \
     com.oplus.camera.unit.sdk.adapter \
     com.oplus.camera.unit.sdk
